@@ -1,36 +1,26 @@
-### Hi, I'm Mohamad 👋
+## Mohamad Najda
 
-Software engineer (Ensimag, Grenoble INP) working as a **Murex technical consultant** in capital markets — and building products on the side.
+Software engineer from Ensimag (Grenoble INP). I work as a Murex technical consultant in capital markets, and I build my own projects on the side.
 
-- 🏦 **By day:** Murex MX.3 technical consulting — integration, configuration and support of trading & risk platforms for financial institutions.
-- 🚀 **On the side:** I take ideas from zero to a working product — scoping the business case, then designing and shipping the software.
-- 🛠️ **Stack I reach for:** Python · TypeScript / Next.js / React Native · Java · C · SQL
+Day to day I work on Murex MX.3: integration, configuration and support for trading and risk platforms. Outside of work I mostly write Python and TypeScript (Next.js, React Native), plus some Java, C and SQL.
 
----
+### Side projects
 
-### 🚀 Ventures & products
+- **MoCart** (private): finds deals on US salvage-car auctions. It scans Copart data every day, values each lot against similar sold ones, and sends alerts on Telegram. Python, SQLite.
+- [**Jour J**](https://github.com/najdamohamad/jourj-homepage): landing page for a service that handles employee birthdays and work anniversaries for companies in Paris. Next.js.
+- [**myPharma**](https://github.com/najdamohamad/myPharma): mobile app to keep track of the medicines you have at home and see which ones are expired. Still in progress. Expo / React Native.
 
-| Project | What it is | Stack |
-|---|---|---|
-| **MoCart** *(private)* | Deal-finder for US salvage-car auctions (Copart). Daily scan of public auction data, deterministic valuation against comparable sold lots, immutable pre-auction "paper bids" scored after the sale, Telegram alerts and an HTML dashboard. | Python · SQLite · launchd · Telegram Bot API |
-| [**Jour J**](https://github.com/najdamohamad/jourj-homepage) | Done-for-you service that runs employee birthdays and work anniversaries for Paris scale-ups — marketing site for the pilot offer. | Next.js · React · TypeScript |
-| [**myPharma**](https://github.com/najdamohamad/myPharma) | Mobile app that turns your home medicine cabinet into virtual shelves and flags expired or expiring medicines. *(in progress)* | Expo · React Native · TypeScript |
+### Freelance
 
-### 💼 Freelance
+- **O.M.S Sécurité** (private): website for a Paris locksmith. Local SEO pages per district, quote requests with photo upload, key-copy orders paid through Stripe. Next.js, Tailwind, Stripe, Resend.
 
-- **O.M.S Sécurité** *(client, private repo)* — Website for a 24/7 Paris locksmith & security business: local-SEO landing pages per district and service, quote requests with photo upload, key-copy ordering with Stripe Checkout, Google reviews integration. *Next.js 16 · React 19 · Tailwind v4 · Stripe · Resend*
+### School projects
 
-### 🧠 Engineering projects
+- [deca-compiler](https://github.com/najdamohamad/deca-compiler): compiler for Deca, a subset of Java, built as a group project. Java, ANTLR.
+- [x86-mini-kernel](https://github.com/najdamohamad/x86-mini-kernel): small 32-bit x86 kernel with a VGA console, timer interrupts and a round-robin scheduler. C, x86 assembly.
+- [multithreaded-ogg-video-player](https://github.com/najdamohamad/multithreaded-ogg-video-player): Ogg video player using producer/consumer threads to keep audio and video in sync. C, SDL2.
+- [spell-checker-data-structures](https://github.com/najdamohamad/spell-checker-data-structures): comparing linked lists, hash tables, tries and radix trees for a spell checker. C.
+- [c-memory-allocator-and-unix-shell](https://github.com/najdamohamad/c-memory-allocator-and-unix-shell): a malloc implementation and a small Unix shell. C.
+- [java-multi-agent-simulations](https://github.com/najdamohamad/java-multi-agent-simulations): Game of Life, Schelling segregation, boids and predator/prey simulations. Java.
 
-| Project | Highlights | Stack |
-|---|---|---|
-| [**deca-compiler**](https://github.com/najdamohamad/deca-compiler) | Team-built multi-pass compiler for Deca (a Java subset): ANTLR parser, type checker, object-oriented code generation (method tables, dynamic dispatch), 298 test programs, CI with coverage. | Java · ANTLR4 · Maven · JUnit |
-| [**x86-mini-kernel**](https://github.com/najdamohamad/x86-mini-kernel) | Minimal 32-bit x86 kernel: VGA console, timer interrupts, context switching, round-robin scheduling. | C · x86 asm · QEMU |
-| [**multithreaded-ogg-video-player**](https://github.com/najdamohamad/multithreaded-ogg-video-player) | Producer/consumer video player with audio/video sync. | C · pthreads · SDL2 |
-| [**spell-checker-data-structures**](https://github.com/najdamohamad/spell-checker-data-structures) | Benchmarks linked list, hash table, trie and radix tree for speed and memory. | C |
-| [**c-memory-allocator-and-unix-shell**](https://github.com/najdamohamad/c-memory-allocator-and-unix-shell) | Three-tier malloc (free list, buddy allocator, mmap) and a Unix mini-shell. | C |
-| [**java-multi-agent-simulations**](https://github.com/najdamohamad/java-multi-agent-simulations) | Game of Life, Schelling, Boids and predator/prey on a discrete-event scheduler. | Java |
-
----
-
-📫 Open to conversations about capital-markets tech, Murex, and early-stage products.
+Feel free to reach out if you want to talk about Murex, capital markets tech or early-stage products.
